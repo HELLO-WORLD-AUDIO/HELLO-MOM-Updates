@@ -6,6 +6,25 @@
     <description>Signed updates for HELLO MOM</description>
     <language>en</language>
     <item>
+      <title>0.7.20</title>
+      <pubDate>Sun, 29 Nov 2026 09:23:02 GMT</pubDate>
+      <sparkle:version>0.7.20</sparkle:version>
+      <sparkle:shortVersionString>0.7.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## HELLO MOM v0.7.20
+
+### 改善
+- Ulanziプラグインを1.0.1へ更新しました。機器の接続確認によるCPU負荷を大幅に減らしました。
+- 負荷が高い状態でも、Ulanziの機器が誤って未接続と表示されにくくなりました。
+
+### 更新方法
+- v0.7.14以降：アプリメニューまたはConfigの「Check for Updates…」から更新できます。
+- v0.7.13以前：配布するDMGまたはPKGで手動更新してください。
+- 導入済みのUlanziプラグインは、更新後にConfig → Controller Pluginsから更新し、Ulanzi Studioを再起動してください。
+</description>
+      <enclosure url="https://github.com/HELLO-WORLD-AUDIO/HELLO-MOM-Updates/releases/download/v0.7.20/HELLO_MOM.zip" length="46490625" type="application/octet-stream" sparkle:edSignature="mESIyNPmkT7col+H5nSQV/2y5T5Sul+ZX8Opeq5SSGvDbOjJs77MfwlhCBqOM2FF0bvQY6HwtdDwXTtXPZLHDg==" />
+    </item>
+    <item>
       <title>0.7.19</title>
       <pubDate>Tue, 24 Nov 2026 19:38:19 GMT</pubDate>
       <sparkle:version>0.7.19</sparkle:version>
