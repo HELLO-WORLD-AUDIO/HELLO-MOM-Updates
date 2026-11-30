@@ -6,6 +6,31 @@
     <description>Signed updates for HELLO MOM</description>
     <language>en</language>
     <item>
+      <title>0.7.21</title>
+      <pubDate>Mon, 30 Nov 2026 18:59:42 GMT</pubDate>
+      <sparkle:version>0.7.21</sparkle:version>
+      <sparkle:shortVersionString>0.7.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## HELLO MOM v0.7.21
+
+### 修正
+- Config → Admin Menu → MOM Instancesで名前やUnit IDを保存すると、NIC・ボタンのラベル・色などの設定が消え、MOM 2以降が止まる問題を修正しました。
+- 設定ファイルが読み込めなかったとき、初期設定で上書きする前に元のファイルを別名（config.json.unreadable-日時）で残すようにしました。
+- 設定として読み込めない.hmomファイルをインポートしたとき、全設定が初期値に置き換わる問題を修正しました。
+- 設定をインポートした後、ホットキー・操作結果オーバーレイ・Multiの表示に新しい設定が反映されない問題を修正しました。
+- 外部から不正な音量の値が送られたとき、音量が最大まで上がる問題を修正しました。
+- 特定の形のリクエストでアプリの通信部分が停止する問題を修正しました。
+
+### 改善
+- 動作中のMOMの名前を変えたとき、確認のうえそのMOMだけを再接続し、DADmanの表示名にも反映するようにしました。他のMOMの接続は切れません。
+
+### 更新方法
+- v0.7.14以降：アプリメニューまたはConfigの「Check for Updates…」から更新できます。
+- v0.7.13以前：配布するDMGまたはPKGで手動更新してください。
+</description>
+      <enclosure url="https://github.com/HELLO-WORLD-AUDIO/HELLO-MOM-Updates/releases/download/v0.7.21/HELLO_MOM.zip" length="46545505" type="application/octet-stream" sparkle:edSignature="7qeMW1B1ChPc8caepKRJBbQ4yTLMsZ56gR86sQhfa/aukX5AO7clza24imifRxvD8BR0mOIeiaCrC2OeOaEZBw==" />
+    </item>
+    <item>
       <title>0.7.20</title>
       <pubDate>Sun, 29 Nov 2026 09:23:02 GMT</pubDate>
       <sparkle:version>0.7.20</sparkle:version>
