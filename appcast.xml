@@ -6,6 +6,26 @@
     <description>Signed updates for HELLO MOM</description>
     <language>en</language>
     <item>
+      <title>0.7.22</title>
+      <pubDate>Tue, 01 Dec 2026 15:25:00 GMT</pubDate>
+      <sparkle:version>0.7.22</sparkle:version>
+      <sparkle:shortVersionString>0.7.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## HELLO MOM v0.7.22
+
+### 修正
+- DADmanのDevice Listで、HELLO MOMのバージョンが「HELLO MOM 0.0.0」と表示される問題を修正しました。表示を更新するにはDADmanを再起動してください。
+- SoundFlowの接続状態が表示されない問題を修正しました。
+- Scheps MOM Deckが起動しているときの警告が表示されない問題を修正しました。
+- 操作とDADmanとの通信が重なったとき、まれに通信が乱れる可能性があった問題を修正しました。
+
+### 更新方法
+- v0.7.14以降：アプリメニューまたはConfigの「Check for Updates…」から更新できます。
+- v0.7.13以前：配布するDMGまたはPKGで手動更新してください。
+</description>
+      <enclosure url="https://github.com/HELLO-WORLD-AUDIO/HELLO-MOM-Updates/releases/download/v0.7.22/HELLO_MOM.zip" length="46586970" type="application/octet-stream" sparkle:edSignature="jNdcgqJzyJ7UHvSbdGZiCjy9tGGmC9lkenrQy1pAn9FNG9nJbHaCQomAuz2YOodCTGP2pDG9itXYOQtQq7vFAA==" />
+    </item>
+    <item>
       <title>0.7.21</title>
       <pubDate>Mon, 30 Nov 2026 18:59:42 GMT</pubDate>
       <sparkle:version>0.7.21</sparkle:version>
